@@ -1,0 +1,8 @@
+Es importante que las plataformas tecnológicas reciban información 
+de forma estructurada porque así los datos se pueden organizar, almacenar y procesar 
+de manera más eficiente. Esto facilita que las entidades analicen los reportes enviados por los ciudadanos, 
+respondan más rápido a sus necesidades y tomen mejores decisiones basadas en información clara y ordenada. 
+Además, reduce errores y mejora la comunicación entre los ciudadanos y las instituciones.
+También permite realizar un mejor seguimiento de cada solicitud o reporte presentado. 
+De esta manera, se fortalece la transparencia y la participación ciudadana en los asuntos públicos. 
+Asimismo, contribuye a que los servicios sean más ágiles, efectivos y accesibles para toda la comunidad.

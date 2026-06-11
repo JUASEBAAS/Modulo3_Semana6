@@ -1,0 +1,13 @@
+El servidor responde confirmando que recibió correctamente la información que envié.
+En la respuesta aparecen los mismos datos que mandé en la petición, es decir, 
+el nombre "Maria" y el mensaje "Hola comunidad". De esta manera puedo comprobar 
+que la comunicación entre el cliente y el servidor funciona correctamente 
+y que los datos fueron procesados sin errores.
+
+La respuesta fue: 
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}

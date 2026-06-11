@@ -1,0 +1,4 @@
+{
+  "tipo": "Empresa de Agua",
+  "descripcion": "Los pobladores del barrio La Honda reportan suspensiones del servicio de agua de manera inesperada."
+}
